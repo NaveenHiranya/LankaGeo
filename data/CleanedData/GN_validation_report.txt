@@ -1,0 +1,80 @@
+LANKAGEO - GN DIVISION VALIDATION REPORT
+==================================================
+
+Total records: 14043
+Unique IDs: 14043
+DS records: 373
+Errors: 0
+Warnings: 65
+
+
+ERRORS
+==================================================
+
+WARNINGS
+==================================================
+LK2206125: Both English and local names are missing
+LK2215285: Both English and local names are missing
+LK2218265: Both English and local names are missing
+LK2221150: Both English and local names are missing
+LK4130000: Both English and local names are missing
+LK5104002: Both English and local names are missing
+LK5104003: Both English and local names are missing
+LK5104004: Both English and local names are missing
+LK5104005: Both English and local names are missing
+LK5104013: Both English and local names are missing
+LK5109012: Both English and local names are missing
+LK5109021: Both English and local names are missing
+LK5109022: Both English and local names are missing
+LK5109065: Both English and local names are missing
+LK5115006: Both English and local names are missing
+LK5115014: Both English and local names are missing
+LK5115016: Both English and local names are missing
+LK5115200: Both English and local names are missing
+LK5115210: Both English and local names are missing
+LK5115215: Both English and local names are missing
+LK5115235: Both English and local names are missing
+LK5124009: Both English and local names are missing
+LK5124017: Both English and local names are missing
+LK5127018: Both English and local names are missing
+LK5130011: Both English and local names are missing
+LK5133019: Both English and local names are missing
+LK5136230: Both English and local names are missing
+LK5136235: Both English and local names are missing
+LK5139007: Both English and local names are missing
+LK5221150: Both English and local names are missing
+LK5221155: Both English and local names are missing
+LK5221160: Both English and local names are missing
+LK5221165: Both English and local names are missing
+LK5221170: Both English and local names are missing
+LK5221175: Both English and local names are missing
+LK5221180: Both English and local names are missing
+LK5221185: Both English and local names are missing
+LK5221190: Both English and local names are missing
+LK5221195: Both English and local names are missing
+LK5221200: Both English and local names are missing
+LK5221205: Both English and local names are missing
+LK5221210: Both English and local names are missing
+LK5221215: Both English and local names are missing
+LK5221230: Both English and local names are missing
+LK5221235: Both English and local names are missing
+LK5221240: Both English and local names are missing
+LK5221245: Both English and local names are missing
+LK5221250: Both English and local names are missing
+LK5221255: Both English and local names are missing
+LK5221260: Both English and local names are missing
+LK5221265: Both English and local names are missing
+LK5221270: Both English and local names are missing
+LK5221275: Both English and local names are missing
+LK5221280: Both English and local names are missing
+LK5221285: Both English and local names are missing
+LK5221290: Both English and local names are missing
+LK5221295: Both English and local names are missing
+LK5221300: Both English and local names are missing
+LK6145226: Both English and local names are missing
+LK6145227: Both English and local names are missing
+LK6145228: Both English and local names are missing
+LK8215135: Both English and local names are missing
+LK8218210: Both English and local names are missing
+LK9106080: Both English and local names are missing
+LK9118005: Both English and local names are missing

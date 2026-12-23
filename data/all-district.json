@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "LK11",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "කොළඹ දිස්ත්‍රික්ක",
+      "en": "Colombo",
+      "slug": "colombo-lk11"
+    },
+    "code": {
+      "id": "LK11",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1",
+      "level": 1,
+      "name": {
+        "local": "බස්නාහිර පළාත",
+        "en": "Western",
+        "slug": "western-lk1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 13,
+      "gnd": 557
+    },
+    "zip_codes": [
+      "10206"
+    ],
+    "geo": {
+      "lat": "6.848",
+      "lon": "80.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK12",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "ගම්පහ දිස්ත්‍රික්",
+      "en": "Gampaha",
+      "slug": "gampaha-lk12"
+    },
+    "code": {
+      "id": "LK12",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1",
+      "level": 1,
+      "name": {
+        "local": "බස්නාහිර පළාත",
+        "en": "Western",
+        "slug": "western-lk1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 13,
+      "gnd": 1177
+    },
+    "zip_codes": [
+      "11040"
+    ],
+    "geo": {
+      "lat": "7.119",
+      "lon": "80.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK13",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "කඵතර දිස්ත්‍රික්ක",
+      "en": "Kalutara",
+      "slug": "kalutara-lk13"
+    },
+    "code": {
+      "id": "LK13",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1",
+      "level": 1,
+      "name": {
+        "local": "බස්නාහිර පළාත",
+        "en": "Western",
+        "slug": "western-lk1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 14,
+      "gnd": 762
+    },
+    "zip_codes": [
+      "70472"
+    ],
+    "geo": {
+      "lat": "6.576",
+      "lon": "80.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK21",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "මහනුවර දිස්ත්‍රික",
+      "en": "Kandy",
+      "slug": "kandy-lk21"
+    },
+    "code": {
+      "id": "LK21",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 20,
+      "gnd": 1187
+    },
+    "zip_codes": [
+      "20420"
+    ],
+    "geo": {
+      "lat": "7.215",
+      "lon": "80.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK22",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "මාතලේ දිස්ත්‍රික්",
+      "en": "Matale",
+      "slug": "matale-lk22"
+    },
+    "code": {
+      "id": "LK22",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 11,
+      "gnd": 545
+    },
+    "zip_codes": [
+      "21090"
+    ],
+    "geo": {
+      "lat": "7.698",
+      "lon": "80.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK23",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "නුවරඑළිය දිස්ත්‍ර",
+      "en": "Nuwara Eliya",
+      "slug": "nuwara-eliya-lk23"
+    },
+    "code": {
+      "id": "LK23",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 10,
+      "gnd": 491
+    },
+    "zip_codes": [
+      "20742"
+    ],
+    "geo": {
+      "lat": "7.013",
+      "lon": "80.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK31",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "ගාල්ල දිස්ත්‍රික්",
+      "en": "Galle",
+      "slug": "galle-lk31"
+    },
+    "code": {
+      "id": "LK31",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 22,
+      "gnd": 895
+    },
+    "zip_codes": [
+      "80460"
+    ],
+    "geo": {
+      "lat": "6.204",
+      "lon": "80.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK32",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "මාතර දිස්ත්‍රික්ක",
+      "en": "Matara",
+      "slug": "matara-lk32"
+    },
+    "code": {
+      "id": "LK32",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 16,
+      "gnd": 650
+    },
+    "zip_codes": [
+      "81414"
+    ],
+    "geo": {
+      "lat": "6.158",
+      "lon": "80.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK33",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "හම්බන්තොට දිස්ත්‍",
+      "en": "Hambantota",
+      "slug": "hambantota-lk33"
+    },
+    "code": {
+      "id": "LK33",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 12,
+      "gnd": 576
+    },
+    "zip_codes": [
+      "82632"
+    ],
+    "geo": {
+      "lat": "6.276",
+      "lon": "81.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK41",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "යාපනය දිස්ත්‍රික්",
+      "en": "Jaffna",
+      "slug": "jaffna-lk41"
+    },
+    "code": {
+      "id": "LK41",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 15,
+      "gnd": 436
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.644",
+      "lon": "79.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK42",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "මන්නාරම දිස්ත්‍රි",
+      "en": "Mannar",
+      "slug": "mannar-lk42"
+    },
+    "code": {
+      "id": "LK42",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 5,
+      "gnd": 153
+    },
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.881",
+      "lon": "80.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK43",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "වවුනියා දිස්ත්‍රි",
+      "en": "Vavuniya",
+      "slug": "vavuniya-lk43"
+    },
+    "code": {
+      "id": "LK43",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 4,
+      "gnd": 102
+    },
+    "zip_codes": [
+      "43000"
+    ],
+    "geo": {
+      "lat": "8.836",
+      "lon": "80.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK44",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "මුලතිවු දිස්ත්‍රි",
+      "en": "Mullaitivu",
+      "slug": "mullaitivu-lk44"
+    },
+    "code": {
+      "id": "LK44",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 6,
+      "gnd": 135
+    },
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.181",
+      "lon": "80.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK45",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "කිලිනොච්චි දිස්ත්",
+      "en": "Kilinochchi",
+      "slug": "kilinochchi-lk45"
+    },
+    "code": {
+      "id": "LK45",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 4,
+      "gnd": 95
+    },
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.448",
+      "lon": "80.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK51",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "මඩකලපුව දිස්ත්‍රි",
+      "en": "Batticaloa",
+      "slug": "batticaloa-lk51"
+    },
+    "code": {
+      "id": "LK51",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 14,
+      "gnd": 368
+    },
+    "zip_codes": [
+      "30424"
+    ],
+    "geo": {
+      "lat": "7.834",
+      "lon": "81.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK52",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "අම්පාර දිස්ත්‍රික",
+      "en": "Ampara",
+      "slug": "ampara-lk52"
+    },
+    "code": {
+      "id": "LK52",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 19,
+      "gnd": 503
+    },
+    "zip_codes": [
+      "32014"
+    ],
+    "geo": {
+      "lat": "7.125",
+      "lon": "81.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK53",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "ත්‍රිකුණාමළය දිස්",
+      "en": "Trincomalee",
+      "slug": "trincomalee-lk53"
+    },
+    "code": {
+      "id": "LK53",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 11,
+      "gnd": 230
+    },
+    "zip_codes": [
+      "31032"
+    ],
+    "geo": {
+      "lat": "8.568",
+      "lon": "81.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK61",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "කුරුණෑගල දිස්ත්‍ර",
+      "en": "Kurunegala",
+      "slug": "kurunegala-lk61"
+    },
+    "code": {
+      "id": "LK61",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6",
+      "level": 1,
+      "name": {
+        "local": "වයඹ පළාත",
+        "en": "North Western",
+        "slug": "north-western-lk6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 30,
+      "gnd": 1610
+    },
+    "zip_codes": [
+      "60406"
+    ],
+    "geo": {
+      "lat": "7.728",
+      "lon": "80.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK62",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "පුත්තලම දිස්ත්‍රි",
+      "en": "Puttalam",
+      "slug": "puttalam-lk62"
+    },
+    "code": {
+      "id": "LK62",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6",
+      "level": 1,
+      "name": {
+        "local": "වයඹ පළාත",
+        "en": "North Western",
+        "slug": "north-western-lk6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 16,
+      "gnd": 548
+    },
+    "zip_codes": [
+      "61532"
+    ],
+    "geo": {
+      "lat": "7.916",
+      "lon": "79.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK71",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "අනුරාධපුර දිස්ත්‍",
+      "en": "Anuradhapura",
+      "slug": "anuradhapura-lk71"
+    },
+    "code": {
+      "id": "LK71",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7",
+      "level": 1,
+      "name": {
+        "local": "උතුරු මැද පළාත",
+        "en": "North Central",
+        "slug": "north-central-lk7"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 22,
+      "gnd": 694
+    },
+    "zip_codes": [
+      "50564"
+    ],
+    "geo": {
+      "lat": "8.369",
+      "lon": "80.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK72",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "පොළොන්නරුව දිස්ත්",
+      "en": "Polonnaruwa",
+      "slug": "polonnaruwa-lk72"
+    },
+    "code": {
+      "id": "LK72",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7",
+      "level": 1,
+      "name": {
+        "local": "උතුරු මැද පළාත",
+        "en": "North Central",
+        "slug": "north-central-lk7"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 7,
+      "gnd": 295
+    },
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.994",
+      "lon": "81.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK81",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "බදුල්ල දිස්ත්‍රික",
+      "en": "Badulla",
+      "slug": "badulla-lk81"
+    },
+    "code": {
+      "id": "LK81",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8",
+      "level": 1,
+      "name": {
+        "local": "ඌව පළාත",
+        "en": "Uva",
+        "slug": "uva-lk8"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 15,
+      "gnd": 567
+    },
+    "zip_codes": [
+      "90016"
+    ],
+    "geo": {
+      "lat": "7.082",
+      "lon": "81.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK82",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "මොණරාගල දිස්ත්‍රි",
+      "en": "Monaragala",
+      "slug": "monaragala-lk82"
+    },
+    "code": {
+      "id": "LK82",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8",
+      "level": 1,
+      "name": {
+        "local": "ඌව පළාත",
+        "en": "Uva",
+        "slug": "uva-lk8"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 11,
+      "gnd": 319
+    },
+    "zip_codes": [
+      "91000"
+    ],
+    "geo": {
+      "lat": "6.873",
+      "lon": "81.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK91",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "රත්නපුර දිස්ත්‍රි",
+      "en": "Ratnapura",
+      "slug": "ratnapura-lk91"
+    },
+    "code": {
+      "id": "LK91",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9",
+      "level": 1,
+      "name": {
+        "local": "සබරගමුව පළාත",
+        "en": "Sabaragamuwa",
+        "slug": "sabaragamuwa-lk9"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 18,
+      "gnd": 575
+    },
+    "zip_codes": [
+      "70150"
+    ],
+    "geo": {
+      "lat": "6.58",
+      "lon": "80.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK92",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "කෑගල්ල දිස්ත්‍රික",
+      "en": "Kegalle",
+      "slug": "kegalle-lk92"
+    },
+    "code": {
+      "id": "LK92",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9",
+      "level": 1,
+      "name": {
+        "local": "සබරගමුව පළාත",
+        "en": "Sabaragamuwa",
+        "slug": "sabaragamuwa-lk9"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 11,
+      "gnd": 573
+    },
+    "zip_codes": [
+      "71204"
+    ],
+    "geo": {
+      "lat": "7.113",
+      "lon": "80.321"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

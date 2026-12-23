@@ -1,0 +1,317 @@
+[
+  {
+    "id": "LK2",
+    "level": 1,
+    "level_name": {
+      "local": "පළාත",
+      "en": "Province"
+    },
+    "name": {
+      "local": "මධ්‍යම පළාත",
+      "en": "Central",
+      "slug": "central-lk2"
+    },
+    "code": {
+      "id": "LK2",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 3,
+      "gnd": 2223,
+      "dsd": 41
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.382",
+      "lon": "80.723"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/central-lk2/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
+  },
+  {
+    "id": "LK5",
+    "level": 1,
+    "level_name": {
+      "local": "පළාත",
+      "en": "Province"
+    },
+    "name": {
+      "local": "නැගෙනහිර පළාත",
+      "en": "Eastern",
+      "slug": "eastern-lk5"
+    },
+    "code": {
+      "id": "LK5",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 3,
+      "gnd": 1101,
+      "dsd": 44
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.75",
+      "lon": "81.412"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/eastern-lk5/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
+  },
+  {
+    "id": "LK7",
+    "level": 1,
+    "level_name": {
+      "local": "පළාත",
+      "en": "Province"
+    },
+    "name": {
+      "local": "උතුරු මැද පළාත",
+      "en": "North Central",
+      "slug": "north-central-lk7"
+    },
+    "code": {
+      "id": "LK7",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 2,
+      "gnd": 989,
+      "dsd": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.281",
+      "lon": "80.485"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/north-central-lk7/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
+  },
+  {
+    "id": "LK6",
+    "level": 1,
+    "level_name": {
+      "local": "පළාත",
+      "en": "Province"
+    },
+    "name": {
+      "local": "වයඹ පළාත",
+      "en": "North Western",
+      "slug": "north-western-lk6"
+    },
+    "code": {
+      "id": "LK6",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 2,
+      "gnd": 2158,
+      "dsd": 46
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.913",
+      "lon": "80.107"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/north-western-lk6/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
+  },
+  {
+    "id": "LK4",
+    "level": 1,
+    "level_name": {
+      "local": "පළාත",
+      "en": "Province"
+    },
+    "name": {
+      "local": "උතුරු පළාත",
+      "en": "Northern",
+      "slug": "northern-lk4"
+    },
+    "code": {
+      "id": "LK4",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 5,
+      "gnd": 921,
+      "dsd": 34
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.18",
+      "lon": "80.481"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/northern-lk4/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
+  },
+  {
+    "id": "LK9",
+    "level": 1,
+    "level_name": {
+      "local": "පළාත",
+      "en": "Province"
+    },
+    "name": {
+      "local": "සබරගමුව පළාත",
+      "en": "Sabaragamuwa",
+      "slug": "sabaragamuwa-lk9"
+    },
+    "code": {
+      "id": "LK9",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 2,
+      "gnd": 1148,
+      "dsd": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.813",
+      "lon": "80.335"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/sabaragamuwa-lk9/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
+  },
+  {
+    "id": "LK3",
+    "level": 1,
+    "level_name": {
+      "local": "පළාත",
+      "en": "Province"
+    },
+    "name": {
+      "local": "දකුණු පළාත",
+      "en": "Southern",
+      "slug": "southern-lk3"
+    },
+    "code": {
+      "id": "LK3",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 3,
+      "gnd": 2121,
+      "dsd": 50
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.249",
+      "lon": "80.461"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/southern-lk3/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
+  },
+  {
+    "id": "LK8",
+    "level": 1,
+    "level_name": {
+      "local": "පළාත",
+      "en": "Province"
+    },
+    "name": {
+      "local": "ඌව පළාත",
+      "en": "Uva",
+      "slug": "uva-lk8"
+    },
+    "code": {
+      "id": "LK8",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 2,
+      "gnd": 886,
+      "dsd": 26
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.954",
+      "lon": "81.235"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/uva-lk8/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
+  },
+  {
+    "id": "LK1",
+    "level": 1,
+    "level_name": {
+      "local": "පළාත",
+      "en": "Province"
+    },
+    "name": {
+      "local": "බස්නාහිර පළාත",
+      "en": "Western",
+      "slug": "western-lk1"
+    },
+    "code": {
+      "id": "LK1",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 3,
+      "gnd": 2496,
+      "dsd": 40
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.828",
+      "lon": "80.033"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/western-lk1/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
+  }
+]
