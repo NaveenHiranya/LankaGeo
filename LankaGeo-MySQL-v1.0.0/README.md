@@ -1,21 +1,51 @@
 # LankaGeo MySQL implementation
 
-LankaGeo provides structured location data for Sri Lanka. This repository stores the administrative hierarchy in MySQL and includes a Flask example that lets users choose a location from Province down to Grama Niladhari (GN) Division.
+LankaGeo provides structured location data for Sri Lanka. This project stores Sri Lankan administrative locations in MySQL and includes a Flask example for selecting locations from Province to Grama Niladhari (GN) Division.
 
-## Example location selector
+## Get the project
 
-The example application is in [`location-selector-MySQL/`](location-selector-MySQL/). It queries the `locations` table through an API and displays the available administrative levels.
+Clone the LankaGeo repository, then change into the MySQL implementation folder. Run the setup commands in this README from that folder:
 
-## Choose an implementation level
+```bash
+git clone https://github.com/NaveenHiranya/LankaGeo.git
+cd LankaGeo/LankaGeo-MySQL-v1.0.0
+```
+## Example location selector## Example location selector
 
-The two implementations use the same `locations` table and level numbering:
+The example is available in [`location-selector-MySQL/`](location-selector-MySQL/). It reads location records from the MySQL `locations` table and presents the administrative hierarchy in a web interface.
 
-| Level | Administrative unit | Data file | Schema setup | Import script |
-| --- | --- | --- | --- | --- |
-| 3 | Divisional Secretariat (DS) Division | [`data/Divisional_Secretariat.json`](data/Divisional_Secretariat.json) | [`database_MySQL/create_schema_Divisional_Secretariat.py`](database_MySQL/create_schema_Divisional_Secretariat.py) | [`scripts_MySQL/import_mysql_Divisional_Secretariat.py`](scripts_MySQL/import_mysql_Divisional_Secretariat.py) |
-| 4 | Grama Niladhari (GN) Division | [`data/GN_Division.json`](data/GN_Division.json) | [`database_MySQL/create_schema_GN_Division.py`](database_MySQL/create_schema_GN_Division.py) | [`scripts_MySQL/import_mysql_GN_Divisional.py`](scripts_MySQL/import_mysql_GN_Divisional.py) |
+## Choose your implementation level
 
-Level 3 data contains Province, District, and DS Division records. Level 4 data contains GN Division records, each linked to its parent DS Division. To use the selector through GN Division, import the Level 3 data first, then the Level 4 data.
+### Level 3 — Divisional Secretariat level
+
+![Level 3 example](images/LEVEL3.png)
+
+| Requirement | File |
+| --- | --- |
+| Location data | [`data/Divisional_Secretariat.json`](data/Divisional_Secretariat.json) |
+| Create database schema | [`database_MySQL/create_schema_Divisional_Secretariat.py`](database_MySQL/create_schema_Divisional_Secretariat.py) |
+| Import location data | [`scripts_MySQL/import_mysql_Divisional_Secretariat.py`](scripts_MySQL/import_mysql_Divisional_Secretariat.py) |
+| MySQL schema SQL | [`database_MySQL/schema_Divisional_Secretariat.sql`](database_MySQL/schema_Divisional_Secretariat.sql) |
+| Environment template | [`.env.example`](.env.example) |
+
+This level includes Province, District, and Divisional Secretariat records.
+
+### Level 4 — Grama Niladhari Division level
+
+![Level 4 example](images/LEVEL4.png)
+
+| Requirement | File |
+| --- | --- |
+| GN Division data | [`data/GN_Division.json`](data/GN_Division.json) |
+| Parent DS data | [`data/Divisional_Secretariat.json`](data/Divisional_Secretariat.json) |
+| Create Level 3 schema | [`database_MySQL/create_schema_Divisional_Secretariat.py`](database_MySQL/create_schema_Divisional_Secretariat.py) |
+| Create Level 4 schema | [`database_MySQL/create_schema_GN_Division.py`](database_MySQL/create_schema_GN_Division.py) |
+| Import parent DS data | [`scripts_MySQL/import_mysql_Divisional_Secretariat.py`](scripts_MySQL/import_mysql_Divisional_Secretariat.py) |
+| Import GN Division data | [`scripts_MySQL/import_mysql_GN_Divisional.py`](scripts_MySQL/import_mysql_GN_Divisional.py) |
+| MySQL schema SQL | [`database_MySQL/schema_GN_Divison.sql`](database_MySQL/schema_GN_Divison.sql) |
+| Environment template | [`.env.example`](.env.example) |
+
+Level 4 GN Division records refer to their parent DS Division. Import the Level 3 data before the Level 4 data.
 
 ## Requirements
 
@@ -23,51 +53,46 @@ Level 3 data contains Province, District, and DS Division records. Level 4 data 
 - MySQL 8.0 or later
 - Python packages: `mysql-connector-python`, `python-dotenv`, and `Flask`
 
-Install the Python packages:
+Install the required packages:
 
 ```bash
 python -m pip install mysql-connector-python python-dotenv Flask
 ```
 
-## Configure and import data
+## Configure MySQL
 
-1. Copy [`.env.example`](.env.example) to `.env` and set your MySQL connection values:
+Create a `.env` file in the project root using [`.env.example`](.env.example) as the template, then set your connection details:
 
-   ```dotenv
-   DB_HOST=localhost
-   DB_PORT=3306
-   DB_USER=root
-   DB_PASSWORD=your_password
-   DB_NAME=lankageo
-   ```
+```dotenv
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=your_password
+DB_NAME=lankageo
+```
 
-2. Run the schema script for the level you want. For Level 4, run the Level 3 schema script first, then the Level 4 schema script:
+The schema scripts create the `lankageo` database and `locations` table. If you use different database or table names, update the corresponding SQL and references in the scripts and example app.
 
-   ```bash
-   python database_MySQL/create_schema_Divisional_Secretariat.py
-   python database_MySQL/create_schema_GN_Division.py
-   ```
+## Set up and import
 
-3. Import the matching data. For Level 4, import Level 3 before Level 4 so the GN Division parent records exist:
+From the project root, run the schema and import scripts for your chosen level. For Level 4, run all four commands in this order so the GN Division parent records are present:
 
-   ```bash
-   python scripts_MySQL/import_mysql_Divisional_Secretariat.py
-   python scripts_MySQL/import_mysql_GN_Divisional.py
-   ```
+```bash
+python database_MySQL/create_schema_Divisional_Secretariat.py
+python scripts_MySQL/import_mysql_Divisional_Secretariat.py
+python database_MySQL/create_schema_GN_Division.py
+python scripts_MySQL/import_mysql_GN_Divisional.py
+```
 
-The schema scripts currently create and select a database named `lankageo`, and create a table named `locations`. If you use different names, update those SQL statements in the schema scripts and the database/table references used by the application before running the setup.
+For Level 3 only, run the first two commands.
 
-## Run the example app
+## Run the example
 
-After importing the data, start the selector from the repository root:
+After importing the data, launch the Flask app from the project root:
 
 ```bash
 python location-selector-MySQL/app.py
 ```
 
-Open the local address printed by Flask in your browser. The selector requests Province, District, DS Division, and (when Level 4 data is imported) GN Division records from the database.
+Open the local address shown by Flask. The selector supports Province, District, DS Division, and GN Division when Level 4 data is loaded.
 
-## MySQL schema files
-
-- [Level 3 SQL schema](database_MySQL/schema_Divisional_Secretariat.sql)
-- [Level 4 SQL schema](database_MySQL/schema_GN_Divison.sql)
