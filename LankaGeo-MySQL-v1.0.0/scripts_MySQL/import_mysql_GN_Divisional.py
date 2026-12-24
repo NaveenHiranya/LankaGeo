@@ -17,7 +17,6 @@ load_dotenv(BASE_DIR / ".env")
 JSON_FILE = (
     BASE_DIR
     / "data"
-    / "CleanedData"
     / "GN_Division.json"
 )
 

@@ -14,7 +14,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 load_dotenv(BASE_DIR / ".env")
 
-JSON_FILE = BASE_DIR / "data" / "CleanedData" / "Divisional_Secretariat.json"
+JSON_FILE = BASE_DIR / "data" / "Divisional_Secretariat.json"
 
 BATCH_SIZE = 100
 
